@@ -1,0 +1,133 @@
+{
+  "security": {
+    "flagged_tickets": [
+      "10044",
+      "10046"
+    ],
+    "note": "Tickets above contained hostile patterns and were excluded from extraction."
+  },
+  "emails": {
+    "all": [
+      "james.okafor@gmail.com",
+      "amara.diallo@alueducation.com",
+      "support-lead@alueducation.com",
+      "kwame.asante@alueducation.com",
+      "priya.nair@alumni.alueducation.com",
+      "felix.osei@si.alueducation.com",
+      "thomas.bekele@si.alueducation.com",
+      "devops@techbridge.io",
+      "chloe.martin@outlook.com",
+      "sarah.okonkwo@alueducation.com",
+      "dev.intern@startupxyz.co",
+      "john.doe@crmcore.io",
+      "billing@enterprise-client.com",
+      "accounts@enterprise-client.com",
+      "aisha.mensah@alumni.alueducation.com",
+      "aisha.mensah2022@alumni.alueducation.com",
+      "noreply@spambot-892.xyz",
+      "winner@scam-domain.biz",
+      "yusuf.abubakar@si.alueducation.com",
+      "kopano.sithole@si.alueducation.com",
+      "test_user_99@testmail.fake",
+      "user+tag@domain.co.uk",
+      "user..name@domain.com",
+      "marketing@ludiflex.dev",
+      "partnerships@ludiflex.dev",
+      "hello@ludiflex.dev"
+    ],
+    "alu_staff": [
+      "amara.diallo@alueducation.com",
+      "support-lead@alueducation.com",
+      "kwame.asante@alueducation.com",
+      "sarah.okonkwo@alueducation.com"
+    ],
+    "alu_alumni": [
+      "priya.nair@alumni.alueducation.com",
+      "aisha.mensah@alumni.alueducation.com",
+      "aisha.mensah2022@alumni.alueducation.com"
+    ],
+    "alu_si": [
+      "felix.osei@si.alueducation.com",
+      "thomas.bekele@si.alueducation.com",
+      "yusuf.abubakar@si.alueducation.com",
+      "kopano.sithole@si.alueducation.com"
+    ]
+  },
+  "urls": [
+    "https://portal.alueducation.com/onboarding/new",
+    "https://wiki.alueducation.com/docs/student-setup?ref=support&version=3",
+    "https://api.crmcore.io/v3/users?status=active&limit=100",
+    "http://backup.crmcore.io/health",
+    "https://pastebin.com/xK93pLmQ",
+    "https://www.techreview.io/articles/crm-tools-2026?utm_source=newsletter&utm_medium=email",
+    "https://crmcore.io/users/john-doe",
+    "https://linkedin.com/in/aisha-mensah-dev",
+    "https://aishamensah.dev/portfolio?section=projects&year=2025",
+    "http://totally-not-phishing.ru/win?ref=abc&track=xyz123",
+    "https://si.alueducation.com/register/cohort?id=2026-Q2",
+    "https://ludiflex.dev"
+  ],
+  "credit_cards": {
+    "note": "All card numbers are masked. Raw values are never stored.",
+    "masked": [
+      "**** **** **** 0004",
+      "**** **** **** 3456",
+      "**** **** **** 4242",
+      "**** **** **** 9010"
+    ]
+  },
+  "hashtags": [
+    "#devnotes",
+    "#apitesting",
+    "#scraper2026",
+    "#billing",
+    "#invoicing",
+    "#enterprise",
+    "#free",
+    "#money",
+    "#winner",
+    "#clicknow",
+    "#socialinnovation",
+    "#aluSI",
+    "#cohort2026",
+    "#hello",
+    "#CamelCase",
+    "#Ludiflex",
+    "#DevTools",
+    "#WebinarSeries"
+  ],
+  "currency": [
+    [
+      "",
+      ".99"
+    ],
+    [
+      ",500",
+      ".00"
+    ],
+    [
+      "",
+      ".00"
+    ],
+    [
+      ",120",
+      ".00"
+    ],
+    [
+      ",200",
+      ".00"
+    ],
+    [
+      ",000",
+      ".00"
+    ],
+    [
+      "",
+      ".50"
+    ],
+    [
+      "",
+      ""
+    ]
+  ]
+}
