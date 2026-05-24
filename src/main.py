@@ -10,7 +10,7 @@ OUTPUT_FILE = "../output/output.json"
 # Example: james.okafor@gmail.com
 EMAIL       = r"[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
 
-# Matches only ALU staff emails - must end with exactly @alueducation.com
+# Matches only ALU staff emails — must end with exactly @alueducation.com
 # Example: amara.diallo@alueducation.com
 ALU_STAFF   = r"[a-zA-Z0-9._%+\-]+@alueducation\.com"
 
@@ -36,15 +36,15 @@ HASHTAG     = r"(?<!\S)#([a-zA-Z][a-zA-Z0-9_]*)"
 
 # Matches a currency symbol followed by an amount, with optional thousands separator and decimals
 # Example: $1,000.00  £899.00  ₦12,500.00  ¥5000
-CURRENCY    = r"[$£€¥₦]\s?\d{1,3}(,\d{3})*(\.\d{2})?"
+CURRENCY    = r"[$£€¥₦]\s?\d{1,3}(?:,\d{3})*(?:\.\d{2})?"
 
 # Patterns used to detect hostile input before extraction runs
 THREAT_PATTERNS = [
-    r"(?i)(select\s+\*|drop\s+table|insert\s+into|delete\s+from|union\s+select)", # SQL injection attempts
-    r"(?i)(<script[\s>]|</script>|onerror\s*=|javascript:)",                      # XSS attack vectors
-    r"\.\./",                                                                     # Directory traversal   
-    r"(\$\{|\{\{)",                                                               # Server-side template injection
-    r"(?i)jndi:",                                                                 # Log4Shell and similar JNDI injection patterns 
+    r"(?i)(select\s+\*|drop\s+table|insert\s+into|delete\s+from|union\s+select)",
+    r"(?i)(<script[\s>]|</script>|onerror\s*=|javascript:)",
+    r"\.\./",
+    r"(\$\{|\{\{)",
+    r"(?i)jndi:",
 ]
 
 # -- Helper functions --
